@@ -6,7 +6,7 @@ const userProfileData = {
   links: [
     { label: "Instagram", url: "https://instagram.com/iambabydoctor___" },
     { label: "Telegram", url: "https://t.me/Babyydoctor" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/belloayomiposi" },
+    { label: "LinkedIn", url: "https://linkedin.com/in/ayomiposi-bello-a4338b232" },
     { label: "X", url: "https://x.com/Baby_doctor14" },
   ]
 };
